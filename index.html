@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flip Disc Text Display</title>
+    <!-- p5.jsの読み込み -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <!-- WebM合成用ライブラリ (WebCodecs APIと連携して完全なオフラインエンコードを行う) -->
+    <script src="https://unpkg.com/webm-muxer/build/webm-muxer.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+    <button
+      id="toggle-ui-btn"
+      title="ツールウィンドウの表示/非表示を切り替えます"
+    >
+      <!-- ハンバーガーメニューのSVGアイコン -->
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+    <div id="recording-indicator">
+      <div class="blink-circle"></div>
+      <span id="recording-time">0.00000</span>
+    </div>
+
+    <!-- 分割された各スクリプトの読み込み -->
+    <script src="js/constants.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/exporter.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/sketch.js"></script>
+  </body>
+</html>
