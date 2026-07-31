@@ -1,0 +1,26 @@
+{
+	"name": "flipdisc",
+	"version": "1.0.0",
+	"description": "フリップディスクディスプレイの挙動をシミュレートし、任意のテキストを動的に表示するWebアプリ。",
+	"main": "index.js",
+	"scripts": {
+		"check": "biome check .",
+		"format": "biome format --write .",
+		"lint": "biome lint ."
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/nullhodo/flip-disc-text-display.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/nullhodo/flip-disc-text-display/issues"
+	},
+	"homepage": "https://github.com/nullhodo/flip-disc-text-display#readme",
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.6",
+		"mp4-muxer": "^5.2.2"
+	}
+}
