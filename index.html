@@ -8,11 +8,14 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
     <!-- WebM合成用ライブラリ (WebCodecs APIと連携して完全なオフラインエンコードを行う) -->
     <script src="https://unpkg.com/webm-muxer/build/webm-muxer.js"></script>
+    <!-- MP4合成用ライブラリ -->
+    <script src="https://unpkg.com/mp4-muxer/build/mp4-muxer.js"></script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div id="canvas-container"></div>
     <button
+      type="button"
       id="toggle-ui-btn"
       title="ツールウィンドウの表示/非表示を切り替えます"
     >
@@ -27,6 +30,7 @@
         stroke-linecap="round"
         stroke-linejoin="round"
       >
+        <title>Menu</title>
         <line x1="3" y1="12" x2="21" y2="12"></line>
         <line x1="3" y1="6" x2="21" y2="6"></line>
         <line x1="3" y1="18" x2="21" y2="18"></line>
