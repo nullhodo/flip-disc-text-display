@@ -160,7 +160,7 @@ function startOfflineRender(format = "mp4") {
 			});
 
 			offlineVideoEncoder.configure({
-				codec: "avc1.42E01E",
+				codec: "avc1.64002a",
 				width: encWidth,
 				height: encHeight,
 				bitrate: 16e6,
